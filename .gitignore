@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+tools/jvmtest/harness.jar
+tools/train/*.npz

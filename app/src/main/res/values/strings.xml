@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SonarSense</string>
+    <string name="accessibility_label">SonarSense air gestures</string>
+    <string name="accessibility_description">Lets SonarSense scroll the screen and go back when you wave over the phone. It only performs swipes; it does not read the content of other apps.</string>
+</resources>
